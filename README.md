@@ -87,3 +87,13 @@ The API returns personalized recommendations such as:
   ]
 }
 ```
+
+## Evaluation
+
+| Metric | Value |
+|---------|-------|
+| Precision@10 | 0.000909 |
+| Recall@10 | 0.009091 |
+| Hit Rate@10 | 0.009091 |
+| NDCG@10 | 0.004825 |
+| Coverage | 0.006770 |
