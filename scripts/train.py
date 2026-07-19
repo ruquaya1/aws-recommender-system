@@ -19,8 +19,10 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 
+import os
+
 DATA_PATH = Path(
-    "/Users/ruquaya/Downloads/Electronics.jsonl.gz"
+    os.getenv("DATA_PATH", "/data/Electronics.jsonl.gz")
 )
 
 MODEL_DIR = Path("models")
